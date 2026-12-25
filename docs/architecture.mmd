@@ -1,0 +1,25 @@
+flowchart LR
+    subgraph Client["User Browser (Client)"]
+        UI["Next.js Pages<br/>/ · /scenarios · /compare<br/>/scenario/{id} · /how-we-decide"]
+        PDF["jsPDF Report Generator<br/>(Client-side PDF Export)"]
+    end
+
+    subgraph Vercel["Vercel Hobby (Public Cloud · PaaS / Serverless)"]
+        FE["Next.js App Router SSR & CDN"]
+        API["Route Handlers (Stateless FaaS)<br/>GET /health<br/>POST /api/estimate<br/>GET/POST /api/scenarios<br/>GET /api/scenarios/{id}"]
+        CFG["src/config/cloudConfig.ts<br/>Single Config File"]
+        ENG["Pure Simulation Engine<br/>Elasticity · Cost · Rules<br/>Mixed Plan · Break-Even"]
+    end
+
+    subgraph Neon["Neon Free Tier (Public Cloud · Managed DBaaS)"]
+        DB[("PostgreSQL Database<br/>Table: scenarios (JSONB)")]
+    end
+
+    UI -->|HTTPS| FE
+    FE -->|Calls| API
+    UI -->|JSON REST| API
+    UI --> PDF
+    API --> CFG
+    API --> ENG
+    ENG --> CFG
+    API -->|Stateless HTTP SQL| DB

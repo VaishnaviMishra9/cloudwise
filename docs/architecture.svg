@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="520" viewBox="0 0 1120 520" font-family="Inter, Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,1 L9,5 L0,9 Z" fill="#475569"/>
+    </marker>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1120" height="520" fill="#f8fafc"/>
+  <text x="40" y="42" font-size="22" font-weight="700" fill="#0f172a">CloudWise — System Architecture</text>
+  <text x="40" y="64" font-size="13" fill="#64748b">Cloud Hackathon 2026 · Problem 2 · Zero-cost, stateless public-cloud deployment (Vercel Hobby + Neon Free)</text>
+
+  <!-- Client Group -->
+  <rect x="36" y="96" width="248" height="360" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" filter="url(#shadow)"/>
+  <rect x="36" y="96" width="248" height="38" rx="16" fill="#0f172a"/>
+  <rect x="36" y="120" width="248" height="14" fill="#0f172a"/>
+  <text x="54" y="121" font-size="13" font-weight="600" fill="#f8fafc">User Browser (Client)</text>
+
+  <rect x="56" y="160" width="208" height="128" rx="10" fill="#eef2ff" stroke="#a5b4fc"/>
+  <text x="72" y="186" font-size="13" font-weight="700" fill="#312e81">CloudWise Web UI</text>
+  <text x="72" y="208" font-size="11.5" fill="#3730a3">/ — Advisor &amp; Simulator</text>
+  <text x="72" y="226" font-size="11.5" fill="#3730a3">/scenarios — Saved Gallery</text>
+  <text x="72" y="244" font-size="11.5" fill="#3730a3">/scenario/[id] — Share Link</text>
+  <text x="72" y="262" font-size="11.5" fill="#3730a3">/compare · /how-we-decide</text>
+
+  <rect x="56" y="314" width="208" height="92" rx="10" fill="#ecfdf5" stroke="#6ee7b7"/>
+  <text x="72" y="340" font-size="13" font-weight="700" fill="#065f46">Client-Side PDF Export</text>
+  <text x="72" y="362" font-size="11.5" fill="#047857">jsPDF + jspdf-autotable</text>
+  <text x="72" y="382" font-size="11" fill="#059669">Zero server storage required</text>
+
+  <!-- Vercel Group -->
+  <rect x="348" y="96" width="444" height="360" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" filter="url(#shadow)"/>
+  <rect x="348" y="96" width="444" height="38" rx="16" fill="#4338ca"/>
+  <rect x="348" y="120" width="444" height="14" fill="#4338ca"/>
+  <text x="366" y="121" font-size="13" font-weight="600" fill="#ffffff">Vercel Hobby — PaaS &amp; Serverless Functions (FaaS)</text>
+
+  <rect x="372" y="158" width="186" height="118" rx="10" fill="#f1f5f9" stroke="#94a3b8"/>
+  <text x="388" y="182" font-size="12.5" font-weight="700" fill="#0f172a">Next.js App Router</text>
+  <text x="388" y="202" font-size="11" fill="#475569">SSR + Static CDN Assets</text>
+  <text x="388" y="220" font-size="11" fill="#475569">Recharts Visualizations</text>
+  <text x="388" y="238" font-size="11" fill="#475569">Zod Input Validation</text>
+  <text x="388" y="258" font-size="10.5" font-weight="600" fill="#4338ca">Scale-to-zero · Stateless</text>
+
+  <rect x="582" y="158" width="186" height="118" rx="10" fill="#fef3c7" stroke="#f59e0b"/>
+  <text x="598" y="182" font-size="12.5" font-weight="700" fill="#92400e">REST API Handlers</text>
+  <text x="598" y="202" font-size="11" font-family="Consolas, monospace" fill="#78350f">GET /health</text>
+  <text x="598" y="220" font-size="11" font-family="Consolas, monospace" fill="#78350f">POST /api/estimate</text>
+  <text x="598" y="238" font-size="11" font-family="Consolas, monospace" fill="#78350f">GET/POST /api/scenarios</text>
+  <text x="598" y="256" font-size="11" font-family="Consolas, monospace" fill="#78350f">GET /api/scenarios/[id]</text>
+
+  <rect x="372" y="308" width="186" height="116" rx="10" fill="#e0f2fe" stroke="#38bdf8"/>
+  <text x="388" y="332" font-size="12.5" font-weight="700" fill="#0c4a6e">Pure Simulation Engine</text>
+  <text x="388" y="352" font-size="11" fill="#0369a1">• Elasticity &amp; SLA Delay</text>
+  <text x="388" y="370" font-size="11" fill="#0369a1">• Cost &amp; Mixed Plan Opt.</text>
+  <text x="388" y="388" font-size="11" fill="#0369a1">• 60-Mo Break-Even Math</text>
+  <text x="388" y="406" font-size="11" fill="#0369a1">• S1–S4 / D1–D4 Rules</text>
+
+  <rect x="582" y="308" width="186" height="116" rx="10" fill="#f3e8ff" stroke="#a855f7"/>
+  <text x="598" y="332" font-size="12.5" font-weight="700" fill="#581c87">Single Config File</text>
+  <text x="598" y="352" font-size="10.5" font-family="Consolas, monospace" fill="#6b21a8">src/config/cloudConfig.ts</text>
+  <text x="598" y="374" font-size="11" fill="#7e22ce">• 70% target utilisation</text>
+  <text x="598" y="392" font-size="11" fill="#7e22ce">• 1 min · 1h delay</text>
+  <text x="598" y="410" font-size="11" fill="#7e22ce">• ABES Cloud Rate Card</text>
+
+  <!-- Neon Group -->
+  <rect x="856" y="96" width="228" height="360" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" filter="url(#shadow)"/>
+  <rect x="856" y="96" width="228" height="38" rx="16" fill="#0f766e"/>
+  <rect x="856" y="120" width="228" height="14" fill="#0f766e"/>
+  <text x="874" y="121" font-size="13" font-weight="600" fill="#ffffff">Neon Free — DBaaS (PaaS)</text>
+
+  <ellipse cx="970" cy="212" rx="74" ry="20" fill="#ccfbf1" stroke="#0d9488" stroke-width="1.5"/>
+  <rect x="896" y="212" width="148" height="82" fill="#ccfbf1" stroke="none"/>
+  <line x1="896" y1="212" x2="896" y2="294" stroke="#0d9488" stroke-width="1.5"/>
+  <line x1="1044" y1="212" x2="1044" y2="294" stroke="#0d9488" stroke-width="1.5"/>
+  <ellipse cx="970" cy="294" rx="74" ry="20" fill="#99f6e4" stroke="#0d9488" stroke-width="1.5"/>
+  <text x="970" y="246" text-anchor="middle" font-size="12.5" font-weight="700" fill="#115e59">PostgreSQL 16</text>
+  <text x="970" y="266" text-anchor="middle" font-size="11" fill="#0f766e">Table: scenarios</text>
+  <text x="970" y="282" text-anchor="middle" font-size="10.5" font-family="Consolas, monospace" fill="#134e4a">id · name · input_json</text>
+
+  <rect x="880" y="338" width="180" height="86" rx="10" fill="#f0fdfa" stroke="#5eead4"/>
+  <text x="896" y="362" font-size="11.5" font-weight="600" fill="#115e59">Serverless HTTP Driver</text>
+  <text x="896" y="382" font-size="11" fill="#0f766e">• 1 GB free, no expiry</text>
+  <text x="896" y="400" font-size="11" fill="#0f766e">• Scales to zero after 5m</text>
+  <text x="896" y="416" font-size="11" fill="#0f766e">• Survives app redeploys</text>
+
+  <!-- Arrows -->
+  <line x1="264" y1="205" x2="368" y2="205" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="316" y="196" text-anchor="middle" font-size="10.5" font-weight="600" fill="#334155">HTTPS</text>
+
+  <line x1="264" y1="242" x2="578" y2="242" stroke="#475569" stroke-width="1.6" stroke-dasharray="5 3" marker-end="url(#arrow)"/>
+  <text x="316" y="258" text-anchor="middle" font-size="10" fill="#475569">JSON API</text>
+
+  <line x1="160" y1="288" x2="160" y2="310" stroke="#059669" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <line x1="558" y1="215" x2="578" y2="215" stroke="#475569" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <line x1="465" y1="276" x2="465" y2="304" stroke="#475569" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <line x1="675" y1="276" x2="675" y2="304" stroke="#475569" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <line x1="582" y1="366" x2="562" y2="366" stroke="#7e22ce" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <line x1="636" y1="276" x2="508" y2="308" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+  <line x1="768" y1="226" x2="888" y2="242" stroke="#0f766e" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="824" y="220" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0f766e">TLS SQL</text>
+
+  <!-- Footer -->
+  <text x="40" y="492" font-size="11.5" fill="#64748b">Secrets stored in platform environment variables only (DATABASE_URL, STUDENT_ROLL_NO). GitHub Public Repo triggers Vercel deployments and injects GIT_COMMIT_SHA into GET /health.</text>
+</svg>
